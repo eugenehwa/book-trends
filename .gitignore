@@ -13,3 +13,4 @@
 !data/arch.json
 !data/instext.json
 !data/ins/*.json
+!data/cases.json
