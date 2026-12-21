@@ -1,0 +1,24 @@
+{
+ "name": "출판땡땡",
+ "short_name": "출판땡땡",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f6f5f1",
+ "theme_color": "#43357a",
+ "lang": "ko",
+ "description": "서점 3사 판매 순위와 급등 원인, 업계 이슈, 지원사업, 채용 공고까지. 출판의 모든 것을 매일 아침 모읍니다.",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
