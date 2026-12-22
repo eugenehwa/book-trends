@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>출판땡땡 주소가 publish00.com으로 바뀌었어요</title><meta name="robots" content="noindex">
+<script>
+  // 옛 주소의 하위 경로(/book-trends/privacy 등)를 새 주소의 같은 경로로 넘긴다
+  var p = location.pathname.replace(/^\/book-trends\/?/, '').replace(/\.html$/, '').replace(/^index$/, '');
+  location.replace('https://publish00.com/' + p + location.search + location.hash);
+</script>
+</head><body><p>출판땡땡 주소가 바뀌었어요. <a href="https://publish00.com/">publish00.com</a>으로 이동합니다.</p></body></html>
