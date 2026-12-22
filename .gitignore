@@ -14,3 +14,5 @@
 !data/instext.json
 !data/ins/*.json
 !data/cases.json
+!terms.html
+!privacy.html
